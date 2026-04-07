@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="ex_3_1/ex_3_1.csproj" />
+  <Project Path="ex_3_2/ex_3_2.csproj" />
+  <Project Path="ex_3_2_p/ex_3_2_p.csproj" />
+  <Project Path="ex_3_3/ex_3_3.csproj" Id="4e0feb89-004d-45f0-a1cd-92e7a94b0032" />
+  <Project Path="ex_3_4/ex_3_4.csproj" Id="6d9203ce-21fc-4f77-b38d-b434205a9cf4" />
+  <Project Path="ex_3_5/ex_3_5.csproj" Id="c7e89587-027e-4552-8817-57384d9c648b" />
+  <Project Path="var_8/var_8.csproj" Id="5e503d8d-e1cb-4623-8c12-0175f7738761" />
+</Solution>
